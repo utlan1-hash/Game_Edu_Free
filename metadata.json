@@ -1,0 +1,8 @@
+{
+  "name": "Remix Bảng Vàng",
+  "description": "Nền tảng trò chơi tương tác giáo dục và công cụ lớp học dành cho giáo viên.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
