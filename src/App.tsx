@@ -16,6 +16,7 @@ import {
   saveClassRosters,
   saveQuestionPacks,
 } from './data/defaultData';
+import { GAME_CARD_IMAGES, HERO_CLASSROOM_IMAGE } from './assets/gameImages';
 import { ClassRoster, GameId, NavSection, QuestionPack } from './types';
 
 function SafeIllustration({
@@ -338,7 +339,7 @@ export default function App() {
                 <div className="lg:col-span-6">
                   <div className="h-full min-h-[260px] rounded-2xl overflow-hidden border border-slate-200 bg-white">
                     <SafeIllustration
-                      src="/src/assets/images/hero_classroom_games_1797139223874.jpg"
+                      src={HERO_CLASSROOM_IMAGE}
                       alt="Bảng tương tác lớp học hiển thị vòng quay câu hỏi và thẻ kiến thức"
                       fallbackTitle="Lớp học tương tác Bảng Vàng"
                       className="w-full h-full object-cover"
@@ -457,9 +458,9 @@ export default function App() {
                   >
                     <div>
                       <div className="aspect-[4/3] bg-slate-100 overflow-hidden border-b border-slate-100">
-                        {game.image ? (
+                        {GAME_CARD_IMAGES[game.id] || game.image ? (
                           <SafeIllustration
-                            src={game.image}
+                            src={GAME_CARD_IMAGES[game.id] || game.image || ''}
                             alt={game.title}
                             fallbackTitle={game.title}
                             className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-200"
